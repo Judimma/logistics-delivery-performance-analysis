@@ -60,3 +60,9 @@ The analysis highlights opportunities for transport managers and supply-chain de
 ## Data Disclaimer
 
 This project uses simulated data representing hypothetical freight delivery operations across Tanzanian transport corridors. All findings are illustrative and do not represent actual company or industry performance.
+
+## Author
+
+Judith
+
+Data Analytics | Business Intelligence | Operational Performance Analysis
